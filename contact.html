@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Folgaria Lavarone Ski Resort | Contact</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Gabriel Cole">
+    <meta name="description" content="Contact Folgaria Lavarone Ski Resort with questions or booking requests.">
+
+    <!-- Favicon links -->
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
+    <link rel="manifest" href="favicon_io/site.webmanifest">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+
+<body>
+
+<header>
+    <div class="site-header">
+        <h1><a href="index.html">Folgaria Lavarone Ski Resort</a></h1>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#">Accommodations</a></li>
+                <li><a class="current" href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="hero" role="img" aria-label="Swiss alpine valley with mountains and chalets"></div>
+</header>
+
+<main>
+    <section class="contact-intro">
+        <h2>Contact Us</h2>
+        <p>
+            Please reach out to us with any questions or concerns.
+            We are happy to help you plan your dream vacation with us!
+        </p>
+        <p class="required-note">
+            Required fields marked with a <span class="required">*</span>
+        </p>
+    </section>
+
+    <section class="contact-layout-two">
+
+        <figure class="contact-image">
+            <img src="images/swiss-sunset.jpg" width="800" height="400"
+                 alt="Warm sunset over alpine peaks, a lake, and forest silhouette">
+        </figure>
+
+        <section class="contact-form-section" aria-labelledby="form-heading">
+
+            <h3 id="form-heading">Send Us a Message</h3>
+
+            <form action="https://wp.zybooks.com/form-viewer.php" method="POST" novalidate>
+
+                <div class="form-field">
+                    <label for="full-name">Full Name <span class="required">*</span></label>
+                    <input id="full-name" type="text" name="full-name" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="email">Email Address <span class="required">*</span></label>
+                    <input id="email" type="email" name="email" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="phone">Phone Number <span class="required">*</span></label>
+                    <input id="phone" type="tel" name="phone" required>
+                </div>
+
+                <fieldset class="form-field">
+                    <legend>Preferred Contact Method <span class="required">*</span></legend>
+
+                    <div class="radio-group">
+
+                        <div class="radio-option">
+                            <input type="radio" id="pref-email" name="contact-preference" value="email" required>
+                            <label for="pref-email">Email</label>
+                        </div>
+
+                        <div class="radio-option">
+                            <input type="radio" id="pref-phone" name="contact-preference" value="phone" required>
+                            <label for="pref-phone">Phone</label>
+                        </div>
+
+                    </div>
+                </fieldset>
+
+                <div class="form-field">
+                    <label for="comments">Comments <span class="required">*</span></label>
+                    <textarea id="comments" name="comments" rows="6" required></textarea>
+                </div>
+
+                <button class="btn-submit" type="submit">Submit</button>
+
+            </form>
+        </section>
+
+    </section>
+</main>
+
+<footer>
+    <p>Copyright ©2023 - Folgaria Lavarone Ski Resort</p>
+    <p>This site is for educational purposes only</p>
+</footer>
+
+</body>
+</html>

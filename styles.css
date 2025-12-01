@@ -1,0 +1,296 @@
+/* CSS Reset (Meyer Reset) */
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+}
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+    display: block;
+}
+body { line-height: 1; }
+ol, ul { list-style: none; }
+blockquote, q { quotes: none; }
+table { border-collapse: collapse; }
+
+/* Variables */
+:root {
+    --site-width: 1280px;
+    --text-main: #222;
+    --text-muted: #555;
+    --accent: #0a5b68;
+    --accent-dark: #04313a;
+    --bg-light: #f5f7f9;
+    --bg-card: #fff;
+    --bg-footer: #222;
+    --shadow: 0 4px 10px rgba(0,0,0,0.08);
+
+    --body-font: "Lato", Arial, sans-serif;
+    --heading-font: Georgia, serif;
+}
+
+/* Base */
+body {
+    background: var(--bg-light);
+    font-family: var(--body-font);
+    color: var(--text-main);
+}
+
+/* Container widths */
+header, main, footer {
+    max-width: var(--site-width);
+    margin: 0 auto;
+}
+
+/* Header */
+header {
+    background: #e2e2e2;
+}
+
+.site-header {
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.site-header h1 {
+    font-family: var(--heading-font);
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.site-header h1 a {
+    text-decoration: none;
+    color: var(--text-main);
+}
+
+/* Navigation */
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+}
+
+nav a {
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+}
+
+nav a.current {
+    color: var(--accent);
+}
+
+nav a:hover,
+nav a:focus {
+    color: var(--accent);
+}
+
+/* Hero */
+.hero {
+    height: 260px;
+    background-image: url("images/swiss-valley.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Intro */
+.intro {
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.intro h2 {
+    font-family: var(--heading-font);
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.intro p {
+    max-width: 60ch;
+    margin: 0 auto;
+    text-align: left;
+    color: var(--text-muted);
+    line-height: 1.7;
+}
+
+/* Content Grid */
+.content-grid {
+    padding: 0 2rem 3rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.content-card {
+    background: var(--bg-card);
+    border-radius: .5rem;
+    box-shadow: var(--shadow);
+}
+
+.content-card img {
+    width: 100%;
+    display: block;
+}
+
+.card-text {
+    padding: 1.5rem;
+}
+
+.card-text h3 {
+    font-size: 1.3rem;
+    font-family: var(--heading-font);
+    margin-bottom: .5rem;
+}
+
+.card-text p {
+    color: var(--text-muted);
+    line-height: 1.7;
+}
+
+/* Contact Page */
+.contact-intro {
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.contact-intro h2 {
+    font-family: var(--heading-font);
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.contact-intro p {
+    max-width: 60ch;
+    margin: 0.5rem auto;
+    text-align: left;
+    color: var(--text-muted);
+}
+
+.required {
+    color: red;
+}
+
+/* Layout 2 */
+.contact-layout-two {
+    padding: 0 2rem 3rem;
+}
+
+.contact-image img {
+    width: 100%;
+    border-radius: .5rem;
+    box-shadow: var(--shadow);
+    margin-bottom: 2rem;
+}
+
+/* Form Box */
+.contact-form-section {
+    max-width: 40rem;
+    margin: 0 auto;
+    background: #fff7e6;
+    padding: 2rem;
+    border-radius: .5rem;
+    box-shadow: var(--shadow);
+}
+
+.contact-form-section h3 {
+    font-family: var(--heading-font);
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+/* Form Inputs */
+.form-field {
+    margin-bottom: 1.2rem;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: .3rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea {
+    width: 100%;
+    padding: .6rem .7rem;
+    border: 1px solid #ccc;
+    border-radius: .3rem;
+    font-size: 1rem;
+}
+
+/* Radio Buttons */
+fieldset {
+    border: 1px solid #ccc;
+    padding: 1rem;
+    border-radius: .3rem;
+}
+
+.radio-group {
+    display: flex;
+    gap: 2rem;
+    margin-top: .7rem;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: .4rem;
+}
+
+/* Submit Button */
+.btn-submit {
+    padding: .6rem 1.5rem;
+    background: var(--accent);
+    color: white;
+    border-radius: 100px;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.btn-submit:hover {
+    background: var(--accent-dark);
+}
+
+/* Footer */
+footer {
+    background: var(--bg-footer);
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    line-height: 1.6;
+}
+/* Form required pseudo-states */
+input:focus,
+textarea:focus {
+    outline: 2px solid var(--accent);
+    background: #e6f7fa;
+}
+
+input:invalid,
+textarea:invalid {
+    border-color: red;
+    background: #ffecec;
+}
+.btn-submit:focus {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
